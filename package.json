@@ -3,12 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "env-cmd -e local next dev",
+    "build": "env-cmd -e production next build",
+    "start": "env-cmd -e production next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "env-cmd": "^10.1.0",
     "next": "16.2.6",
     "react": "19.2.4",
     "react-dom": "19.2.4"
